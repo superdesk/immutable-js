@@ -64,7 +64,7 @@
     "colors": "1.2.5",
     "del": "3.0.0",
     "dtslint": "0.1.2",
-    "eslint": "4.19.1",
+    "eslint": "10.16.0",
     "eslint-config-airbnb": "16.1.0",
     "eslint-config-prettier": "2.9.0",
     "eslint-plugin-import": "2.12.0",
